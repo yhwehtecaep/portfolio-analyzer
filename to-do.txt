@@ -1,0 +1,22 @@
+========== PORTFOLIO ANALYZER =======
+
+1. Display Portfolio
+2. Portfolio Balances
+3. Number of Holdings
+4. Largest Position
+5. Smallest Position
+6. Highest Quantity
+7. Portfolio Status
+8. Watchlist
+9. Search Asset
+
+10. Add Asset
+11. Remove Asset
+14. Portfolio Allocation
+15. Total Return
+16. Gain/Loss
+17. Portfolio Summary
+
+0. Exit
+
+
