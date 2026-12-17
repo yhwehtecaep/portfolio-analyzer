@@ -153,7 +153,7 @@ Market prices are illustrative predefined values and should not be interpreted a
 Portfolio calculations and outputs are not intended to constitute investment advice or recommendations.
 ---
 ## Author
-**YHW Quant Lab**
+**DARA PEACE UDOCHUKWU**
 GitHub: [@yhwehtecaep](https://github.com/yhwehtecaep)
 Project: [Portfolio Analyzer](https://github.com/yhwehtecaep/portfolio-analyzer)
 *Building quantitative tools for understanding financial markets.*
